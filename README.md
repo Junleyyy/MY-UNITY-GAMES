@@ -1,6 +1,4 @@
-# Langgam's Studio — Unity Games Showcase
-
-Portfolio showcase of Unity 3D games developed with custom 3D assets and textures in Blender under **Langgam's Studio** (John Lee). Source code and uncompiled project files are intentionally excluded.
+# MY UNITY GAMES PROJECT
 
 ## Games in This Repository
 - [Eskinita 13](#eskinita-13) — Urban horror and investigative game
