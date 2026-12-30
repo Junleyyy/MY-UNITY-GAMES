@@ -2,7 +2,6 @@
 
 Filipino urban horror and investigative game developed in **Unity 3D** with custom assets and textures created in **Blender** under **Langgam's Studio**.
 
-> **Portfolio Build Notice:** Because the compiled Windows build exceeds GitHub's single-file release limit, the playable build is hosted on itch.io. Source code and uncompiled project files are intentionally excluded.
 
 ## Overview
 - **Genre:** Urban Horror / Investigation
