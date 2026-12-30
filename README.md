@@ -30,7 +30,7 @@ Filipino urban horror and investigative game developed in **Unity 3D** with cust
 ## Play / Download
 - **itch.io Page:** [Eskinita 13 on itch.io](https://junlii.itch.io/eskinita-13)
 - **Version:** `v1.0.0` (Windows x64 `.zip`)
-- **SHA-256 Checksum:** `[Insert SHA-256 hash after zipping]`
+- **SHA-256 Checksum:** `84B3B08E6285B5EC69D1133D2872AC12141E8CD67F15C28E798296071835BA08`
 
 ### How to Run
 1. Download the `.zip` archive from the itch.io page above.
@@ -45,7 +45,7 @@ Filipino late-night **anomaly horror** game set in a neighborhood sari-sari stor
 
 ## Overview
 - **Genre:** Anomaly Horror / Observation
-- **Platform:** Windows (PC) MAC (PC)
+- **Platform:** Windows, macOS
 - **Studio / Creator:** Langgam's Studio (John Lee)
 - **Engine & Tools:** Unity 3D, C#, Blender
 
@@ -59,14 +59,13 @@ Filipino late-night **anomaly horror** game set in a neighborhood sari-sari stor
 <img width="706" height="383" alt="Screenshot 2026-12-28 161459" src="https://github.com/user-attachments/assets/7aa1f787-6641-4143-8705-46194b1bbdb3" />
 <img width="707" height="382" alt="Screenshot 2026-12-28 161433" src="https://github.com/user-attachments/assets/fa5735dc-1fa0-432a-a119-50102ad6c46a" />
 
-
 ## Play / Download
-- **itch.io Page:** `[itch.io link for Sari Sari Store Night Shift](https://junlii.itch.io/sari-sari-store-night-shift)`
-- **Version:** `v0.1.0` / `v1.0.0` (Windows x64 `.zip`)
-- **SHA-256 Checksum:** `[Insert SHA-256 hash after zipping]`
+- **itch.io Page:** [Sari Sari Store Night Shift on itch.io](https://junlii.itch.io/sari-sari-store-night-shift)
+- **Version:** `v1.0.0` (Windows / macOS `.zip`)
+- **SHA-256 Checksum:** `4C2A20BA701C1B9BF7AE85081B651654693D83C79EFDBAAC5D740ACF9B0D18E2`
 
 ### How to Run
-1. Download the `.zip` archive from the build link above.
+1. Download the `.zip` archive from the itch.io page above.
 2. Extract all files into a single folder.
 3. Run the game executable.
 
